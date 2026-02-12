@@ -291,6 +291,7 @@ function initDatePage(){
 Pour: ${getName()}
 De: ${CONFIG.fromName}
 
+A l'occasion  de cette saint-valentin,
 Je veux t’inviter à un moment simple et vrai:
 - un temps pour nous
 - une discussion sans stress
