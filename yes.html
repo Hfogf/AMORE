@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>💝 La Lettre</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="glow"></div>
+
+      <div class="inner">
+        <div class="topbar">
+          <div class="badge">LA LETTRE</div>
+        </div>
+
+        <h1 class="title">
+          Merci <span class="grad" id="yesName">Mon amour</span> 💖
+        </h1>
+
+
+        <div class="letter">
+          <pre id="letterBox" style="margin:0; white-space:pre-wrap; font-family:inherit;"></pre>
+          <div class="signature">— Avec tendresse</div>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" id="nextMem" type="button">📷 Voir les souvenirs</button>
+          <button class="btn ghost" id="nextDate" type="button">💌 Invitation</button>
+          <button class="btn ghost" id="playBtn" type="button">🎮 Message Secret</button>
+          <button class="btn ghost" id="backToQuestion" type="button">← Retour</button>
+        </div>
+
+        <p class="small" style="margin-top:10px;">
+
+        </p>
+      </div>
+
+      <div class="footer">
+      </div>
+    </section>
+  </main>
+
+  <audio id="bgm" preload="auto" loop>
+    <!-- Optionnel: décommente si tu ajoutes assets/love.mp3 -->
+    <!-- <source src="assets/love.mp3" type="audio/mpeg"> -->
+  </audio>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modalCard" role="dialog" aria-modal="true">
+      <h2>💝 Ça compte pour moi</h2>
+      <p>Merci d’être là. Prends ton temps, et lis ❤️</p>
+      <div class="actions" style="justify-content:center; margin-top:14px;">
+        <button class="btn primary" id="modalClose" type="button">Continuer</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="playModal" aria-hidden="true">
+    <div class="modalCard" role="dialog" aria-modal="true">
+      <h2>🎮 Message Secret 💕</h2>
+      <p style="font-size: 18px; margin: 16px 0;">Si tu es ici, c'est que tu es curieuse 😌</p>
+      <p>Voici 3 choses que j'adore chez toi :</p>
+      <ul style="text-align: left; margin: 14px auto; max-width: 320px; line-height: 1.8;">
+        <li>Ton sourire qui illumine mes journées ✨</li>
+        <li>Ta façon d'être toi-même, naturellement 💖</li>
+        <li>Ces petits moments qu'on partage ensemble 🌟</li>
+      </ul>
+      <p style="margin-top: 16px;">Tu es spéciale pour moi. N'oublie jamais ça. ❤️</p>
+      <div class="actions" style="justify-content:center; margin-top:18px;">
+        <button class="btn primary" id="playModalClose" type="button">💖 D'accord</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

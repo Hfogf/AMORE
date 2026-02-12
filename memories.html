@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>📷 Souvenirs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="glow"></div>
+
+      <div class="inner">
+        <div class="topbar">
+          <div class="badge">SOUVENIRS</div>
+        </div>
+
+        <h1 class="title">
+          <span class="grad" id="memName">Mon amour</span> 📷
+        </h1>
+
+        <div class="grid" id="photoGrid">
+          <div class="photo">
+            <img src="WhatsApp%20Image%202026-02-11%20at%205.26.50%20PM.jpeg" alt="Souvenir 1" />
+            <div class="cap">Un moment magique 💫</div>
+          </div>
+          <div class="photo">
+            <img src="WhatsApp%20Image%202026-02-11%20at%205.26.53%20PM.jpeg" alt="Souvenir 2" />
+            <div class="cap">Toi et moi 💕</div>
+          </div>
+          <div class="photo">
+            <img src="WhatsApp%20Image%202026-02-11%20at%205.26.53%20PM.jpeg" alt="Souvenir 3" />
+            <div class="cap">Pour l'éternité ✨</div>
+          </div>
+          <div class="photo">
+            <img src="WhatsApp%20Image%202026-02-11%20at%205.27.05%20PM.jpeg" alt="Souvenir 4" />
+            <div class="cap">Notre histoire ❤️</div>
+          </div>
+          <div class="photo">
+            <img src="WhatsApp%20Image%202026-02-11%20at%205.27.08%20PM.jpeg" alt="Souvenir 5" />
+            <div class="cap">À jamais ensemble 🌹</div>
+          </div>
+          <div class="photo">
+            <img src="WhatsApp%20Image%202026-02-11%20at%205.27.10%20PM.jpeg" alt="Souvenir 6" />
+            <div class="cap">Mon amour éternel 💝</div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" id="toDate" type="button">💌 Passer à l’invitation</button>
+          <button class="btn ghost" id="backToLetter" type="button">← Retour</button>
+        </div>
+      </div>
+
+      <div class="footer">
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+      <img id="lightboxImage" src="" alt="Image agrandie" />
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
