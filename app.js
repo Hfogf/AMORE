@@ -60,8 +60,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (startBtn){
     startBtn.addEventListener("click", () => {
-      setName(nameInput?.value || getName());
-      go("question.html");
+      const inputValue = nameInput?.value?.trim() || "";
+      
+      if (inputValue.toLowerCase() === "manmie") {
+        setName(inputValue);
+        go("question.html");
+      } else {
+        // Message d'erreur
+        alert("❌ Oh non... Ce n'est pas le bon nom. Réessaie encore Manmie...");
+        nameInput.value = "";
+        nameInput.focus();
+      }
     });
   }
 
@@ -292,7 +301,7 @@ Pour: ${getName()}
 De: ${CONFIG.fromName}
 
 A l'occasion  de cette saint-valentin,
-Je veux t’inviter à un moment simple et vrai:
+Je veux t’inviter chez moi à un moment simple et vrai:
 - un temps pour nous
 - une discussion sans stress
 - et un souvenir à créer
